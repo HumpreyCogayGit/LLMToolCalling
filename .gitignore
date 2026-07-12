@@ -1,0 +1,67 @@
+# ToolBlock V3 Git ignore rules
+# Keep source code, tests, documentation, and learning literature tracked.
+
+# --- Operating system / editor noise ---
+.DS_Store
+._*
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Python bytecode and caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- Virtual environments and local dependency installs ---
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# --- Build, packaging, and distribution outputs ---
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- Local configuration, credentials, and logs ---
+.env*
+!.env.example
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Generated runtime/user output ---
+src/mnt/user-data/outputs/
+tmp/
+temp/
+
+# --- Keep required project files and helpful learning literature uploadable ---
+!src/
+!tests/
+!docs/
+!Asset/
+!architecture.md
+!documentation.md
+!requirements.txt
